@@ -129,7 +129,8 @@ The neural-network output is used as a signal-likeness score for trigger classif
 
 This repository supports the analysis presented in:
 
-**G. M. R. Barbosa et al., _Neural Networks for Single-Detector Supernova Gravitational Wave Search_.**
+**G. M. R. Barbosa et al., _MLP Classification of cWB Triggers for Core-Collapse Supernovae
+Searches with a Single LIGO Detector_.**
 
 Manuscript in preparation.
 
