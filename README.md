@@ -132,7 +132,6 @@ This repository supports the analysis presented in:
 **G. M. R. Barbosa et al., _MLP Classification of cWB Triggers for Core-Collapse Supernovae
 Searches with a Single LIGO Detector_.**
 
-Manuscript in preparation.
 
 ## Contact
 
